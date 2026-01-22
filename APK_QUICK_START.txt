@@ -1,0 +1,69 @@
+═══════════════════════════════════════════════════════════════════════════════
+                    MATCH APP - BUILD APK IN 10 MINUTES
+═══════════════════════════════════════════════════════════════════════════════
+
+STEP 1: DEPLOY TO VERCEL (3 minutes)
+─────────────────────────────────────────────────────────────────────────────
+
+Option A - With GitHub:
+  1. Push code to GitHub
+  2. Go to https://vercel.com/new
+  3. Import your repository
+  4. Click Deploy
+  5. Copy your URL (e.g., https://match-app.vercel.app)
+
+Option B - Without GitHub:
+  1. npm i -g vercel
+  2. vercel
+  3. Follow prompts, copy your URL
+
+STEP 2: BUILD PRODUCTION READY APP (2 minutes)
+─────────────────────────────────────────────────────────────────────────────
+
+  npm run build
+
+STEP 3: CREATE APK WITH PWA BUILDER (5 minutes)
+─────────────────────────────────────────────────────────────────────────────
+
+  1. Go to https://www.pwabuilder.com
+  2. Paste your Vercel URL in the input box
+  3. Click "Start" and wait for scan
+  4. Click "Package" → "Android" → "Generate"
+  5. Choose "APK" format
+  6. Click "Generate"
+  7. Download the APK file (wait 2-3 minutes)
+
+STEP 4: INSTALL ON ANDROID PHONE (2 minutes)
+─────────────────────────────────────────────────────────────────────────────
+
+  1. Transfer APK to phone (via USB or email)
+  2. Settings → Apps → Install Unknown Apps → Enable file manager
+  3. Open Downloads folder
+  4. Tap APK file
+  5. Click Install
+  6. Done!
+
+═══════════════════════════════════════════════════════════════════════════════
+
+TEST YOUR APP
+─────────────────────────────────────────────────────────────────────────────
+
+Login:
+  Email: demo@email.com
+  Password: password
+
+Features to test:
+  ✓ Discover page - browse profiles
+  ✓ Matches page - see mutual connections
+  ✓ Chat page - message people
+  ✓ Video/Audio calls - click icons in chat header
+  ✓ Lounge page - group chat with online singles
+  ✓ Account page - view profile & settings
+
+═══════════════════════════════════════════════════════════════════════════════
+
+TOTAL TIME: 12 MINUTES from now to live APK on your phone!
+
+═══════════════════════════════════════════════════════════════════════════════
+
+Need help? Read PWA_BUILDER_APK_GUIDE.md for detailed instructions
